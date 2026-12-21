@@ -1,11 +1,11 @@
 cask "menubox" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.5.8"
-  sha256 arm:   "0693cadbc5438ae6c963af97abbe8cde50a5f189890565b2252b9006204d9cb0",
-         intel: "7d51350fadbf863bd60544a45e458db6a65f75d0c0d920a45e1175557aef8513"
+  version "1.5.9"
+  sha256 arm:   "04bf8795911b2b2602aa30290ffdc0c560d88f6f8b2d62d1a76487a345306b36",
+         intel: "31a72675ea561299293387eb38de4cec11e5163645a23536971a300c8f361d63"
 
-  url "https://github.com/elixirevo/menubox/releases/download/v1.5.8/MenuBox-#{version}-#{arch}.dmg"
+  url "https://github.com/elixirevo/menubox/releases/download/v1.5.9/MenuBox-#{version}-#{arch}.dmg"
   name "MenuBox"
   desc "Menu bar utility for hiding and opening status bar apps"
   homepage "https://github.com/elixirevo/menubox"
